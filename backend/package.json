@@ -1,0 +1,18 @@
+{
+  "name": "truck-rental-api",
+  "version": "1.0.0",
+  "description": "API REST Truck Rental (Oracle + MongoDB) - BDY1103",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mongodb": "^6.12.0",
+    "oracledb": "^6.7.1"
+  }
+}
